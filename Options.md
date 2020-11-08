@@ -6,7 +6,9 @@ Common settings such as fonts, warnings, and software update checks can be found
 
 ## Themes
 
-Theme and translucency settings can be changed in the *View* menu. Since version 1.0, the default theme is Automatic which uses the Plain or Dark theme depending on your system's current light/dark appearance.
+Fun themes and translucency options can be tried out in the *View* menu.
+
+Since version 1.0, the default theme is Automatic which uses the Plain or Dark theme depending on your system's current light/dark appearance.
 
 ## Spelling & Replacements
 
