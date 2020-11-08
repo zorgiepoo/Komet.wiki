@@ -32,4 +32,4 @@ User default flags can be passed for more advanced usage. For example, to use Ko
 
 For this one session, this example overrides and disables a number of conventions usually used to help editing commit messages. Note the default flags must be passed after the file argument. A full list of defaults, albeit undocumented, can be found in the [UserDefaultKeys](https://github.com/zorgiepoo/Komet/blob/main/Komet/UserDefaultKeys.swift) source.
 
-The `ZGAssumeVersionControlledFile` default, which enables editing of the ending comment section, is new to version 1.0.
+The `ZGAssumeVersionControlledFile` default is new to version 1.0.
