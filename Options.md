@@ -27,7 +27,7 @@ Since version 1.0, the default theme is Automatic which uses the Plain or Dark t
 User default flags can be passed from the command line for more advanced usage. For example, to use Komet for altering a configuration file you may invoke:
 
 ```
-/Applications/Komet.app/Contents/MacOS/Komet configuration.txt -ZGAllowEditingCommentSection true -ZGEditorRecommendedSubjectLengthLimitEnabled false -ZGEditorRecommendedBodyLineLengthLimitEnabled false -ZGEditorAutomaticNewlineInsertionAfterSubject false -ZGResumeIncompleteSession false -ZGCommitTextViewAutomaticSpellingCorrection false
+/Applications/Komet.app/Contents/MacOS/Komet configuration.txt -ZGAllowEditingCommentSection true -ZGEditorRecommendedSubjectLengthLimitEnabled false -ZGEditorRecommendedBodyLineLengthLimitEnabled false -ZGEditorAutomaticNewlineInsertionAfterSubject false -ZGResumeIncompleteSession false -ZGCommitTextViewContinuousSpellChecking false -ZGCommitTextViewAutomaticSpellingCorrection false -ZGCommitTextViewAutomaticTextReplacement false
 ```
 
 For this one session, this example overrides and disables a number of conventions usually used to help editing commit messages. A full list of defaults, albeit undocumented, can be found in the [UserDefaultKeys](https://github.com/zorgiepoo/Komet/blob/main/Komet/UserDefaultKeys.swift) source.
