@@ -24,12 +24,12 @@ Since version 1.0, the default theme is Automatic which uses the Plain or Dark t
 
 ## Command Line Flags
 
-User default flags can be passed from the command line for more advanced usage. For example, to use Komet for altering a configuration file you may invoke:
+User default flags can be passed for more advanced usage. For example, to use Komet for altering a configuration file you may invoke:
 
 ```
 /Applications/Komet.app/Contents/MacOS/Komet configuration.txt -ZGAssumeVersionControlledFile false -ZGCommitTextViewContinuousSpellChecking false -ZGCommitTextViewAutomaticSpellingCorrection false -ZGCommitTextViewAutomaticTextReplacement false
 ```
 
-For this one session, this example overrides and disables a number of conventions usually used to help editing commit messages. A full list of defaults, albeit undocumented, can be found in the [UserDefaultKeys](https://github.com/zorgiepoo/Komet/blob/main/Komet/UserDefaultKeys.swift) source.
+For this one session, this example overrides and disables a number of conventions usually used to help editing commit messages. Note the default flags must be passed after the file argument. A full list of defaults, albeit undocumented, can be found in the [UserDefaultKeys](https://github.com/zorgiepoo/Komet/blob/main/Komet/UserDefaultKeys.swift) source.
 
-Note the `ZGAssumeVersionControlledFile` default, which enables editing of the ending comment section, is new to version 1.0.
+The `ZGAssumeVersionControlledFile` default, which enables editing of the ending comment section, is new to version 1.0.
