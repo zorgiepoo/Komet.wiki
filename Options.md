@@ -6,7 +6,7 @@ Common settings regarding fonts, warnings, and software update checks can be fou
 
 ## Spelling & Replacements
 
-Spell checking, automatic spell correction, and text substitution replacement settings can be toggled respectively from the menubar via:
+Automatic spell checking, spell correction, and text replacement settings can be toggled respectively from the menubar via:
 
 *Edit -> Spelling and Grammar -> Check Spelling While Typing*
 
