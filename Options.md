@@ -33,3 +33,5 @@ User default flags can be passed from the command line for more advanced usage. 
 For this one session, this example overrides and disables a number of conventions usually used to help editing commit messages. A full list of defaults, albeit undocumented, can be found in the [UserDefaultKeys](https://github.com/zorgiepoo/Komet/blob/main/Komet/UserDefaultKeys.swift) source.
 
 Note the `ZGAllowEditingCommentSection` default, which enables editing of the ending comment section, is new to version 1.0.
+
+[edit]: this is subject to change
