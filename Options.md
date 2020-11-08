@@ -14,7 +14,7 @@ Spell checking, automatic spell correction, and text substitution replacement se
 
 *Edit -> Substitutions -> Text Replacement*
 
-These are also accessible via right clicking in the editor. By default, the automatic spelling correction and text replacement respect your system default settings in System Preferences.
+These are also accessible via right clicking in the editor. By default, the automatic spelling correction and text replacement settings respect your system default settings in System Preferences.
 
 ## Themes
 
