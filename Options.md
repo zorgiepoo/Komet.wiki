@@ -6,7 +6,7 @@ Common settings such as fonts, warnings, and software update checks can be found
 
 ## Spelling & Replacements
 
-Spell checking, automatic spell correction, and text substitution replacement settings can be toggled respectively via:
+Spell checking, automatic spell correction, and text substitution replacement settings can be toggled respectively from the menubar via:
 
 *Edit -> Spelling and Grammar -> Check Spelling While Typing*
 
@@ -14,7 +14,7 @@ Spell checking, automatic spell correction, and text substitution replacement se
 
 *Edit -> Substitutions -> Text Replacement*
 
-These are also accessible via right clicking in the editor. By default, the latter two respect your system default settings in System Preferences.
+These are also accessible via right clicking in the editor. By default, the automatic spelling correction and text replacement respect your system default settings in System Preferences.
 
 ## Themes
 
@@ -30,6 +30,6 @@ User default flags can be passed from the command line for more advanced usage. 
 /Applications/Komet.app/Contents/MacOS/Komet configuration.txt -ZGAllowEditingCommentSection true -ZGEditorRecommendedSubjectLengthLimitEnabled false -ZGEditorRecommendedBodyLineLengthLimitEnabled false -ZGEditorAutomaticNewlineInsertionAfterSubject false -ZGResumeIncompleteSession false -ZGCommitTextViewAutomaticSpellingCorrection false
 ```
 
-For this one session, this example overrides and disables a number of conventions usually used to help editing commit messages. A full list of defaults can be found in the [UserDefaultKeys](https://github.com/zorgiepoo/Komet/blob/main/Komet/UserDefaultKeys.swift) source.
+For this one session, this example overrides and disables a number of conventions usually used to help editing commit messages. A full list of defaults, albeit undocumented, can be found in the [UserDefaultKeys](https://github.com/zorgiepoo/Komet/blob/main/Komet/UserDefaultKeys.swift) source.
 
-Note the `ZGAllowEditingCommentSection` default is new to version 1.0.
+Note the `ZGAllowEditingCommentSection` default, which enables editing of the ending comment section, is new to version 1.0.
