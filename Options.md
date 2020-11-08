@@ -18,7 +18,7 @@ These are also accessible via right clicking in the editor. By default, the auto
 
 ## Themes
 
-Fun themes and translucency options can be tried out in the *View* menu.
+A fun set of themes and translucency options can be tried out in the *View* menu.
 
 Since version 1.0, the default theme is Automatic which uses the Plain or Dark theme depending on your system's current light/dark appearance.
 
