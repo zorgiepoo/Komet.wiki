@@ -2,7 +2,7 @@
 
 The Preferences window (in *Komet -> Preferences…*) is the first place to check for user settings.
 
-Common settings such as fonts, warnings, and software update checks can be found here.
+Common settings such as fonts, warnings, and software update checks can be found there.
 
 ## Spelling & Replacements
 
