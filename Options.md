@@ -14,7 +14,7 @@ Automatic spell checking, spell correction, and text replacement settings can be
 
 *Edit -> Substitutions -> Text Replacement*
 
-These are also accessible via right clicking in the editor. By default, the automatic spelling correction and text replacement settings respect your system default settings in System Preferences.
+These are also accessible via right clicking in the editor. By default, the automatic spelling correction and text replacement settings respect the system default settings in System Preferences.
 
 ## Themes
 
@@ -24,7 +24,7 @@ Since version 1.0, the default theme is Automatic which uses the Plain or Dark t
 
 ## Command Line Flags
 
-User default flags can be passed for more advanced usage. For example, to use Komet for altering a configuration file you may invoke:
+User default flags can be passed for more advanced usage. For example, to use Komet for altering a configuration file one may invoke:
 
 ```
 /Applications/Komet.app/Contents/MacOS/Komet configuration.txt -ZGAssumeVersionControlledFile false -ZGCommitTextViewContinuousSpellChecking false -ZGCommitTextViewAutomaticSpellingCorrection false -ZGCommitTextViewAutomaticTextReplacement false
